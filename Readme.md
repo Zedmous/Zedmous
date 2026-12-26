@@ -17,8 +17,8 @@
 </p>
 
 <div align="center">
-  <a href="https://zedmous.netlify.app" target="_blank">
-    <img src="https://img.shields.io/badge/🌐_Portfolio-zedmous.netlify.app-BC52EE?style=for-the-badge&logo=astro&logoColor=white" alt="Web Portfolio Astro" />
+  <a href="https://zedmous.com" target="_blank">
+    <img src="https://img.shields.io/badge/🌐_Portfolio-zedmous.com-BC52EE?style=for-the-badge&logo=astro&logoColor=white" alt="Web Portfolio Astro" />
   </a>
 </div>
 
@@ -28,7 +28,7 @@
 
 Hi 👋! My name is **Eduardo Nieves**, and I'm a **Senior Software Engineer, Mathematician, and University Professor** based in Venezuela 🇻🇪.
 
-* 🌐 **Web Portfolio & Scientific Lab**: [**zedmous.netlify.app**](https://zedmous.netlify.app) — Interactive laboratory built with Astro v7, Vite & TypeScript, highlighting cloud architectures, applied mathematics demonstrations, and doctoral roadmap.
+* 🌐 **Web Portfolio & Scientific Lab**: [**zedmous.com**](https://zedmous.com) — Interactive laboratory built with Astro v7, Vite & TypeScript, highlighting cloud architectures, applied mathematics demonstrations, and doctoral roadmap.
 
 With **8+ years of professional experience**, I specialize in designing and scaling high-concurrency backend architectures, mission-critical cloud migrations, and full-stack systems for international enterprises.
 
@@ -155,7 +155,7 @@ With **8+ years of professional experience**, I specialize in designing and scal
   <a href="https://www.linkedin.com/in/zedmous/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:zedmous@gmail.com" target="_blank">
+  <a href="mailto:contact@zedmous.com" target="_blank">
     <img src="https://img.shields.io/badge/Gmail-%23D14836.svg?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
   <a href="https://wa.me/584162502337" target="_blank">
